@@ -1,0 +1,40 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 26,
+  "margin-top": 6,
+  "margin-right": 1420,
+  "margin-left": 8,
+  "spacing": 0,
+
+  "modules-left": ["mango/workspaces", "pulseaudio", "battery", "clock"],
+  "modules-center": [],
+  "modules-right": [],
+
+  "mango/workspaces": {
+    "format": "{icon}",
+    "hide-empty": false,
+    "on-click": "activate",
+    "on-click-right": "toggle",
+    "overview-label": "OVERVIEW"
+  },
+
+  "pulseaudio": {
+    "format": "vol {volume}%",
+    "format-muted": "vol mute",
+    "on-click": "pavucontrol",
+    "scroll-step": 5
+  },
+
+  "battery": {
+    "states": { "warning": 30, "critical": 15 },
+    "format": "bat {capacity}%",
+    "format-charging": "chg {capacity}%",
+    "format-plugged": "plg {capacity}%"
+  },
+
+  "clock": {
+    "format": "{:%H:%M}",
+    "tooltip-format": "{:%A %d %B %Y}"
+  }
+}

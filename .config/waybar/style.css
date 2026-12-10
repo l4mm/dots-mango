@@ -1,0 +1,63 @@
+* {
+  font-family: "gallant12x22", "Terminus", monospace;
+  font-size: 13px;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  min-height: 0;
+  transition: none;
+}
+
+window#waybar {
+  background: #0b120e;
+  color: #c8ccd8;
+  border: 1px solid #3d3a55;
+}
+
+/* workspace tags: every number stays readable, focused tag is a solid block */
+#workspaces button {
+  padding: 0 7px;
+  color: #ffffff;
+  background: transparent;
+}
+#workspaces button.visible {
+  color: #ffffff;
+}
+
+#workspaces button.hidden {
+  color: #b4bcd8;
+}
+#workspaces button.active {
+  color: #0b120e;
+  background: #8fb4e8;
+  border-bottom: 2px solid #ffffff;
+}
+#workspaces button.urgent {
+  color: #e8a0a0;
+}
+#workspaces button:hover {
+  color: #ffffff;
+  background: transparent;
+  box-shadow: none;
+}
+
+/* status modules on the right */
+#pulseaudio,
+#battery,
+#clock {
+  padding: 0 8px;
+  color: #aab3d4;
+}
+#clock {
+  color: #8fb4e8;
+}
+#battery.warning {
+  color: #e0c27a;
+}
+#battery.critical {
+  color: #e8a0a0;
+}
+#battery.charging,
+#battery.plugged {
+  color: #8fb4e8;
+}
