@@ -1,0 +1,166 @@
+*srcery.txt*	Dark srcery colorscheme for (n)vim
+
+An occult colorscheme for (n)vim. Perform your dark magick using clearly
+defined contrasting colors with a pinch of earthly tint for that lived-in
+feel.
+
+Version:   3.0.0
+Author:    Daniel Berg <mail@roosta.sh>
+	w/ contributors
+License:   MIT license
+
+                                         Type |gO| to see the table of contents.
+==============================================================================
+INTRODUCTION                                             *srcery-introduction*
+
+Created using colors that logically adheres to the 16 color base palette of a
+given terminal, while trying to retain its own identity. The colors are
+designed to be easy on the eyes yet contrast well with the background for long
+sessions using an editor or terminal emulator.
+
+==============================================================================
+OPTIONS                                                       *srcery-options*
+
+Srcery includes a few configuration options to customize your experience. To
+change any of these you’d put something like this in your `.vimrc` or
+`init.lua`:
+>vim
+  " vimrc:
+  let g:srcery_normal_float = 1
+
+>lua
+  -- init.lua:
+  vim.g.srcery_normal_float = 1
+
+Make sure that you set these variables before assigning `colorscheme`.
+
+BOLD                                                      *srcery-option-bold*
+
+Enables bold text.
+>vim
+  " Default
+  let g:srcery_bold = 1
+
+ITALIC                                                  *srcery-option-italic*
+
+Enables italic text.
+>vim
+  " Default 
+  let g:srcery_italic = 1
+
+
+UNDERLINE                                            *srcery-option-underline*
+
+Enables underlined text.
+>vim
+  " Default
+  let g:srcery_underline = 1
+
+
+UNDERCURL                                            *srcery-option-undercurl*
+
+Enables undercurled text.
+
+>vim
+  "Default
+  let g:srcery_undercurl = 1
+
+STRIKETHROUGH                                    *srcery-option-strikethrough*
+
+Enables strikethrough text.
+>vim
+  " Default
+  let g:srcery_strikethrough = 1
+
+
+INVERSE                                                *srcery-option-inverse*
+
+Enables inverse highlighting (foreground becomes background, vice
+versa) for visual selection, pmenu selection.
+
+Will use shades of gray if its disabled (0)
+>vim
+  " Default
+  let g:srcery_inverse = 1
+
+
+GUISP_FALLBACK                                  *srcery-option-guisp-fallback*
+
+Use alternate highlighting where colored underline/undercurl is
+unsupported. Set to either `'fg'` or `'bg'
+>vim
+  " Default
+  let g:srcery_guisp_fallback = 'NONE'
+
+
+==============================================================================
+CUSTOMIZE COLORS                                                *srcery-color*
+
+
+You can customize each of Srcery's colors, to customize say the red color:
+
+>vim
+  let g:srcery_red = '#FF0000'
+
+>lua
+  vim.g.srcery_red = '#FF0000'
+
+You can also separately set a different background color `g:srcery_background`,
+instead of the default `g:srcery_black`
+
+Note: Setting this variable to `'NONE'` will make the background inside vim
+transparent
+
+COLOR REFERENCE                                       *srcery-color-reference*
+
+Here's a complete list of colors you can customize with its default value
+assigned.
+>vim
+  let g:srcery_black = '#121110'
+  let g:srcery_red = '#EF2F27'
+  let g:srcery_green = '#519F50'
+  let g:srcery_yellow = '#FBB829'
+  let g:srcery_blue = '#2C78BF'
+  let g:srcery_magenta = '#E02C6D'
+  let g:srcery_cyan = '#0AAEB3'
+  let g:srcery_white = '#C5B088'
+  let g:srcery_bright_black = '#917E6B'
+  let g:srcery_bright_red = '#F75341'
+  let g:srcery_bright_green ='#98BC37'
+  let g:srcery_bright_yellow ='#FED06E'
+  let g:srcery_bright_blue ='#68A8E4'
+  let g:srcery_bright_magenta ='#FF5C8F'
+  let g:srcery_bright_cyan = '#2BE4D0'
+  let g:srcery_bright_white = '#FCE8C3'
+  let g:srcery_dark_green = '#294229'
+  let g:srcery_dark_red = '#4F2321'
+  let g:srcery_dark_blue = '#1E5181'
+  let g:srcery_dark_yellow = '#433519'
+  let g:srcery_dim_green = '#2E5C2E'
+  let g:srcery_orange = '#FF5F00'
+  let g:srcery_bright_orange = '#FF8700'
+  let g:srcery_teal = '#008080'
+  let g:srcery_gray1 = '#1C1B19'
+  let g:srcery_gray2 = '#262522'
+  let g:srcery_gray3 = '#312F2C'
+  let g:srcery_gray4 = '#3B3935'
+  let g:srcery_gray5 = '#45433E'
+  let g:srcery_gray6 = '#504D47'
+
+==============================================================================
+STATUSLINE                                                 *srcery-statusline*
+
+Srcery supports several statuslines, they all follow the same coloring scheme
+with some minor differences.
+
+- https://github.com/nvim-lualine/lualine.nvim
+- https://github.com/vim-airline/vim-airline 
+- https://github.com/itchyny/lightline.vim
+
+The only one requiring configuration is `lightline`:
+>vim
+  let g:lightline = { 'colorscheme': 'srcery' }
+>lua
+  vim.g.lightline = { colorscheme = 'srcery' }
+
+vim: tw=78:ts=8:ft=help:noet :
