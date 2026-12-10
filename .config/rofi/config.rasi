@@ -1,0 +1,9 @@
+configuration {
+  modi: "drun,run,window";
+  show-icons: false;
+  font: "gallant12x22 12";
+  display-drun: "run";
+  display-window: "win";
+}
+
+@theme "~/.config/rofi/sail.rasi"
