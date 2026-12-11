@@ -9,44 +9,43 @@
 }
 
 window#waybar {
-  background: #0b120e;
-  color: #c8ccd8;
-  border: 1px solid #3d3a55;
+  background: #121212;
+  color: #d4d4d4;
+  border: 1px solid #2e2e2e;
 }
 
 /* workspace tags: every number stays readable, focused tag is a solid block */
 #workspaces button {
   padding: 0 7px;
-  color: #ffffff;
+  color: #d4d4d4;
   background: transparent;
 }
 #workspaces button.visible {
-  color: #ffffff;
+  color: #f0f0f0;
 }
-
 #workspaces button.hidden {
-  color: #b4bcd8;
+  color: #8a8a8a;
 }
 #workspaces button.active {
-  color: #0b120e;
+  color: #121212;
   background: #8fb4e8;
-  border-bottom: 2px solid #ffffff;
+  border-bottom: 2px solid #f0f0f0;
 }
 #workspaces button.urgent {
   color: #e8a0a0;
 }
 #workspaces button:hover {
-  color: #ffffff;
+  color: #f0f0f0;
   background: transparent;
   box-shadow: none;
 }
 
-/* status modules on the right */
+/* status modules */
 #pulseaudio,
 #battery,
 #clock {
   padding: 0 8px;
-  color: #aab3d4;
+  color: #b8b8b8;
 }
 #clock {
   color: #8fb4e8;
