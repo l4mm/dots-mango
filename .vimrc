@@ -30,19 +30,7 @@ set splitbelow splitright " natural split directions
 set termguicolors
 set background=dark
 
-" Pure black background while keeping Fogbell's highlighting
-augroup pure_black_bg
-  autocmd!
-  autocmd ColorScheme * highlight Normal      guibg=#000000 ctermbg=NONE
-  autocmd ColorScheme * highlight NormalNC    guibg=#000000 ctermbg=NONE
-  autocmd ColorScheme * highlight SignColumn  guibg=#000000 ctermbg=NONE
-  autocmd ColorScheme * highlight LineNr      guibg=#000000 ctermbg=NONE
-  autocmd ColorScheme * highlight CursorLineNr guibg=#000000 ctermbg=NONE
-  autocmd ColorScheme * highlight EndOfBuffer guibg=#000000 ctermbg=NONE
-  autocmd ColorScheme * highlight VertSplit   guibg=#000000 ctermbg=NONE
-augroup END
-
-silent! colorscheme fogbell
+silent! colorscheme moonfly
 
 " --- Search ---
 set incsearch             " search as you type
