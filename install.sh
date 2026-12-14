@@ -68,7 +68,12 @@ for theme in "$REPO_DIR"/.vim/pack/themes/start/*; do
 done
 
 install_item .local/share/fonts/gallant12x22.ttf .local/share/fonts/gallant12x22.ttf
-install_item walls/field.jpg walls/field.jpg
+
+for wall in "$REPO_DIR"/walls/*; do
+  [ -f "$wall" ] || continue
+  name=${wall##*/}
+  install_item "walls/$name" "walls/$name"
+done
 
 if command -v fc-cache >/dev/null 2>&1; then
   fc-cache -f >/dev/null 2>&1 || true

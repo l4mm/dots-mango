@@ -14,7 +14,8 @@ Personal configs. Take what you want.
 - `.config/foot`: terminal
 - `.config/rofi`: launcher
 - `.vimrc`, `.vim/pack/themes`: vim and colorschemes
-- `walls/field.jpg`: wallpaper
+- `walls/field.jpg`: current wallpaper
+- `walls/church_snow.jpg`: previous wallpaper
 - `.local/share/fonts/gallant12x22.ttf`: font
 - `install.sh`: installer
 
