@@ -1,62 +1,153 @@
+/*
+ * Adok Autumn - Waybar (MangoWM version)
+ * Same rice as the mouffette setup, with mango/workspaces instead of dwl/tags.
+ */
+
+/* Global */
 * {
-  font-family: "gallant12x22", monospace;
-  font-size: 13px;
-  border: none;
-  border-radius: 0;
-  box-shadow: none;
-  min-height: 0;
-  transition: none;
+    border: none;
+    border-radius: 0;
+    min-height: 0;
+    font-family: "gallant12x22", monospace;
+    font-size: 14px;
+    font-weight: normal;
+    box-shadow: none;
+    text-shadow: none;
 }
 
 window#waybar {
-  background: #121212;
-  color: #d4d4d4;
-  border: 1px solid #2e2e2e;
+    background: transparent;
+    color: #eae1d5;
 }
 
-/* workspace tags: every number stays readable, focused tag is a solid block */
+/* Main modules */
+#clock,
+#tray,
+#custom-user,
+#custom-slash-clock,
+#custom-slash-tray,
+#workspaces,
+#custom-slash-one,
+#custom-memory,
+#custom-slash-two,
+#custom-session-distro {
+    background: #0e0d0b;
+    color: #eae1d5;
+    padding: 0 3px;
+    margin: 0;
+}
+
+/* Clock */
+#clock {
+    padding-left: 12px;
+    color: #e4b268;
+}
+
+/* System tray */
+#tray {
+    background: #0e0d0b;
+    padding: 0 5px;
+    margin: 0;
+}
+
+#tray > .passive {
+    -gtk-icon-effect: dim;
+}
+
+#tray > .needs-attention {
+    -gtk-icon-effect: highlight;
+}
+
+/* Tray menu */
+#tray menu {
+    background: #1c1915;
+    color: #eae1d5;
+    border: 1px solid #302a23;
+    border-radius: 0;
+}
+
+#tray menu menuitem {
+    background: transparent;
+    color: #eae1d5;
+    padding: 4px 10px;
+}
+
+#tray menu menuitem:hover {
+    background: #45372a;
+    color: #e4b268;
+}
+
+#tray menu separator {
+    background: #594735;
+    min-height: 1px;
+    margin: 3px 5px;
+}
+
+/* User */
+#custom-user {
+    padding-right: 12px;
+}
+
+/* Tags / workspaces */
+#workspaces {
+    padding-left: 8px;
+    padding-right: 2px;
+}
+
 #workspaces button {
-  padding: 0 7px;
-  color: #d4d4d4;
-  background: transparent;
-}
-#workspaces button.visible {
-  color: #f0f0f0;
-}
-#workspaces button.hidden {
-  color: #8a8a8a;
-}
-#workspaces button.active {
-  color: #121212;
-  background: #8fb4e8;
-  border-bottom: 2px solid #f0f0f0;
-}
-#workspaces button.urgent {
-  color: #e8a0a0;
-}
-#workspaces button:hover {
-  color: #f0f0f0;
-  background: transparent;
-  box-shadow: none;
+    background: transparent;
+    color: #a99b89;
+    padding: 0 5px;
+    margin: 0;
+    border-radius: 0;
 }
 
-/* status modules */
-#pulseaudio,
-#battery,
-#clock {
-  padding: 0 8px;
-  color: #b8b8b8;
+/* Workspace on this output */
+#workspaces button.current_output {
+    color: #eae1d5;
 }
-#clock {
-  color: #8fb4e8;
+
+/* Empty workspace */
+#workspaces button.empty {
+    color: #8c745e;
 }
-#battery.warning {
-  color: #e0c27a;
+
+/* Focused workspace */
+#workspaces button.active,
+#workspaces button.overview {
+    background: #45372a;
+    color: #e4b268;
 }
-#battery.critical {
-  color: #e8a0a0;
+
+/* Urgent workspace */
+#workspaces button.urgent {
+    color: #0e0d0b;
+    background: #e4a080;
 }
-#battery.charging,
-#battery.plugged {
-  color: #8fb4e8;
+
+/* Hover */
+#workspaces button:hover {
+    background: #302820;
+    color: #e4b268;
+}
+
+/* Slash separators */
+#custom-slash-clock,
+#custom-slash-tray,
+#custom-slash-one,
+#custom-slash-two {
+    background: #0e0d0b;
+    color: #8c745e;
+    padding: 0 7px;
+    margin: 0;
+}
+
+/* Memory */
+#custom-memory {
+    padding: 0 3px;
+}
+
+/* Session / distro */
+#custom-session-distro {
+    padding-right: 12px;
 }

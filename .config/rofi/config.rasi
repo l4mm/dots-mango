@@ -6,4 +6,4 @@ configuration {
   display-window: "win";
 }
 
-@theme "~/.config/rofi/sail.rasi"
+@theme "~/.config/rofi/autumn.rasi"
